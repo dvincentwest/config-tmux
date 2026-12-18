@@ -2,8 +2,8 @@
 # Create a "notes" session with a named window per notes directory that exists.
 # Safe to re-run: windows that are already open are left alone.
 notes=(
-  "Work:$HOME/Coding/notes"
-  "Personal:$HOME/Documents/notes"
+  "Work:$HOME/Documents/notes/work"
+  "Personal:$HOME/Documents/notes/personal"
 )
 
 for entry in "${notes[@]}"; do
